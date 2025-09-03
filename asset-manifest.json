@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/action-tracker/static/js/main.3595081e.js",
+    "service-worker.js": "/action-tracker/service-worker.js",
+    "index.html": "/action-tracker/index.html",
+    "main.3595081e.js.map": "/action-tracker/static/js/main.3595081e.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.3595081e.js"
+  ]
+}
