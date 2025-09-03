@@ -1,6 +1,6 @@
 {
-  "name": "action-tracker", // changed from "action_tracker"
-  "homepage": "https://Arshiakosha.github.io/action-tracker", 
+  "name": "action-tracker",
+  "homepage": "https://Arshiakosha.github.io/action-tracker",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
